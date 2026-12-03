@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="idontknowwtf&#305;mdo&#305;ng"/>
+        <attribute name="authors" value="Hande Yava&#351;"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-31 03:50:35 &#214;S"/>
+        <attribute name="created" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTEwLTMxOzEyOjU1OjA5IMOWUzszNzM4"/>
+        <attribute name="edited" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTEwLTMxOzAzOjUwOjM1IMOWUzs1OzM4NDQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="anaMetin" type="String" array="False" size=""/>
+            <declare name="arananMetin" type="String" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="j" type="Integer" array="False" size=""/>
+            <declare name="sayac" type="Integer" array="False" size=""/>
+            <declare name="bulundu" type="Boolean" array="False" size=""/>
+            <declare name="eslesme" type="Boolean" array="False" size=""/>
+            <declare name="boyut1" type="Integer" array="False" size=""/>
+            <declare name="boyut2" type="Integer" array="False" size=""/>
+            <assign variable="bulundu" expression="False"/>
+            <assign variable="i" expression="0"/>
+            <assign variable="sayac" expression="0"/>
+            <output expression="&quot;Ana metni giriniz.&quot;" newline="True"/>
+            <input variable="anaMetin"/>
+            <output expression="&quot;Aranacak metni giriniz.&quot;" newline="True"/>
+            <input variable="arananMetin"/>
+            <assign variable="boyut1" expression="Len(anaMetin)"/>
+            <assign variable="boyut2" expression="Len(arananMetin)"/>
+            <if expression="boyut2 &gt; 0 AND boyut2 &lt;= boyut1">
+                <then>
+                    <while expression="i &lt;= boyut1 - boyut2">
+                        <assign variable="j" expression="0"/>
+                        <assign variable="eslesme" expression="True"/>
+                        <while expression="j &lt; boyut2 AND eslesme = True">
+                            <if expression="Char(anaMetin, i+j) = Char(arananMetin, j)">
+                                <then>
+                                    <assign variable="j" expression="j+1"/>
+                                </then>
+                                <else>
+                                    <assign variable="eslesme" expression="False"/>
+                                </else>
+                            </if>
+                        </while>
+                        <if expression="eslesme = True">
+                            <then>
+                                <assign variable="sayac" expression="sayac+1"/>
+                            </then>
+                            <else/>
+                        </if>
+                        <assign variable="i" expression="i+1"/>
+                    </while>
+                    <output expression="&quot;Aranan metin &quot; &amp; sayac &amp; &quot; kere ge&#231;mektedir.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Ge&#231;ersiz arama metni.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="2. xy denemesi"/>
+        <attribute name="authors" value="Hande Yava&#351;"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-22 02:01:24 &#214;S"/>
+        <attribute name="created" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTEwLTIyOzAyOjAxOjA4IMOWUzszNzI3"/>
+        <attribute name="edited" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTEwLTIyOzAyOjAxOjExIMOWUzsxO0hhbmRlIFlhdmHFnztERVNLVE9QLTBPOEZFSUs7MjAyNi0xMC0yMjswMTo0NDowMyDDllM7MS4geHkgZGVuZW1lc2kuZnByZzs5Mzk0"/>
+        <attribute name="edited" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTEwLTIyOzAyOjAxOjI0IMOWUzsxOzM4MzM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x, y" type="Integer" array="False" size=""/>
+            <output expression="&quot;bir a say&#305;s&#305; giriniz x ekseni i&#231;in&quot;" newline="True"/>
+            <input variable="x"/>
+            <output expression="&quot;bir b say&#305;s&#305; giriniz y ekseni i&#231;in&quot;" newline="True"/>
+            <input variable="y"/>
+            <if expression="x=0 &amp;&amp; y=0">
+                <then>
+                    <output expression="&quot;orijini se&#231;tiniz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="x&gt;0">
+                        <then>
+                            <if expression="y&gt;0">
+                                <then>
+                                    <output expression="&quot;1. b&#246;lge&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;4. b&#246;lge&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </then>
+                        <else>
+                            <if expression="y&gt;0">
+                                <then>
+                                    <output expression="&quot;2. b&#246;lge&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;3. b&#246;lge&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

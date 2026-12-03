@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="say&#305; tahmin oyunu"/>
+        <attribute name="authors" value="Hande Yava&#351;"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-05 03:03:32 &#214;S"/>
+        <attribute name="created" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTExLTA1OzAxOjQxOjA5IMOWUzszNzMz"/>
+        <attribute name="edited" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTExLTA1OzAzOjAzOjMyIMOWUzsxOzM4Mzc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="sayi" type="Integer" array="False" size=""/>
+            <declare name="meow" type="Integer" array="False" size=""/>
+            <declare name="sayac" type="Integer" array="False" size=""/>
+            <assign variable="sayi" expression="random(99)+1"/>
+            <assign variable="sayac" expression="0"/>
+            <do expression="meow!=sayi">
+                <output expression="&quot;Say&#305;y&#305; tahmin et.&quot;" newline="True"/>
+                <input variable="meow"/>
+                <assign variable="sayac" expression="sayac+1"/>
+                <if expression="meow&lt;sayi">
+                    <then>
+                        <output expression="&quot;yukar&#305; &#231;&#305;k&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="meow==sayi">
+                            <then/>
+                            <else>
+                                <output expression="&quot;a&#351;a&#287;&#305; in&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </do>
+            <output expression="sayac &amp; &quot; ad&#305;mda buldunuz. tebrikler&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

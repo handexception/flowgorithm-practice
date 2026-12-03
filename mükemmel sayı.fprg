@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="m&#252;kemmel say&#305;"/>
+        <attribute name="authors" value="Hande Yava&#351;"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-22 03:43:42 &#214;S"/>
+        <attribute name="created" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTEwLTIyOzAyOjU1OjQ4IMOWUzszNzQw"/>
+        <attribute name="edited" value="SGFuZGUgWWF2YcWfO0RFU0tUT1AtME84RkVJSzsyMDI2LTEwLTIyOzAzOjQzOjQyIMOWUzsxOzM4NDA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x, i, sonuc" type="Integer" array="False" size=""/>
+            <assign variable="sonuc" expression="0"/>
+            <output expression="&quot;say&#305;y&#305; giriniz&quot;" newline="True"/>
+            <input variable="x"/>
+            <for variable="i" start="1" end="x/2" direction="inc" step="1">
+                <if expression="x%i==0">
+                    <then>
+                        <assign variable="sonuc" expression="sonuc + i"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <if expression="x==sonuc">
+                <then>
+                    <output expression="&quot;m&#252;kemmel say&#305;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;m&#252;kemmel say&#305; de&#287;il&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
